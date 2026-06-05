@@ -1,0 +1,18 @@
+Nombre del equipo:
+Equipo X
+
+Integrantes:
+Nombre integrante 1
+Nombre integrante 2
+
+Nombre de la aplicación:
+PromptLab Qt
+
+Liga del repositorio:
+https://github.com/usuario/repositorio
+
+Commit de la sesión:
+feat: connect Qt interface with ChatController
+
+Breve descripción del avance:
+Durante esta sesión se creó una aplicación básica en Qt con un campo para escribir un prompt, un botón para enviarlo y un área para mostrar una respuesta simulada. También se creó la clase ChatController para separar la lógica de la interfaz gráfica.
